@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: raj-flask-service
+  description: my flask service
+  annotations:
+    github.com/project-slug: /
+spec:
+  type: service
+  owner: srrprasad
+  lifecycle: experimental
